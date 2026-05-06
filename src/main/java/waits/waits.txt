@@ -1,0 +1,13 @@
+
+Waits->
+1. waits is synchronization between script and application
+2. There is no auto wait feature in selenium
+
+Types of waits
+1. Static wait : Thread.sleep(5000)-from java libary
+2. Dynamic wait
+	a. Implicitly wait : Implicit wait wont work for non webElements: title, URL, alert, windows
+	b. Excplicitly wait
+		b.1. WebDriverWait
+		b.2. FluentWait
+		

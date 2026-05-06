@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="TestNG Regression Suite" verbose="4" thread-count="3"
+	parallel="tests">
+
+	<test name="Login Page Test">
+		<parameter name="url"
+			value="https://naveenautomationlabs.com/opencart/index.php?route=account/login" />
+		<parameter name="browser" value="chrome" />
+		<classes>
+			<class name="testngopencart.LoginPageTest" />
+		</classes>
+	</test>
+
+	<test name="Register Page Test">
+		<parameter name="url"
+			value="https://naveenautomationlabs.com/opencart/index.php?route=account/register" />
+		<parameter name="browser" value="chrome" />
+		<classes>
+			<class name="testngopencart.RegisterPageTest" />
+		</classes>
+	</test>
+
+
+</suite>

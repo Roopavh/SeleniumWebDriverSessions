@@ -1,0 +1,21 @@
+Handling different types of popups
+
+
+A. Alert apis are used to handle the JavaScript alert popups
+	1. Alert
+	2. Confirm
+	3. Prompt
+
+B. File upload popups: using sendKeys(file path)
+
+C. Authentication popups: 2 ways of using it
+	1. Supplying username and password directly in the url - driver.get("https://"+username+":"+password+"@"+"the-internet.herokuapp.com/basic_auth");
+
+	2. By using HasAuthentication interface by typecasting-((HasAuthentication)driver.register(()->new UsernameAndPassword(username, password));
+
+D. Browser window popups-Window handler api will be used to handle the browser window popups
+	1. Tab
+	2. Windows
+	3. Advertisement
+
+
